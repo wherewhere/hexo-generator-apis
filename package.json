@@ -42,7 +42,7 @@
     "url": "git+https://github.com/wherewhere/hexo-generator-apis.git"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "2.0.0-alpha.3",
+    "@modelcontextprotocol/server": "^2.0.0",
     "hexo-util": "^4.0.0"
   },
   "devDependencies": {
